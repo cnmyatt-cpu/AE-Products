@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!-- saved from url=(0092)file:///C:/Users/courtney.clow/Downloads/ae_products_links_mulch_bg_green_heading%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>AE Products LLC Links</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            background: url('background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            color: #0a3c0a;
+        }
+        .button {
+            display: block;
+            width: 250px;
+            margin: 15px auto;
+            padding: 15px;
+            background-color: rgba(255, 255, 255, 0.85);
+            color: #0a3c0a;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .button:hover {
+            background-color: rgba(255, 255, 255, 1);
+        }
+        h1 {
+            background-color: #0a3c0a;
+            color: #ffffff;
+            padding: 10px 0;
+            margin: 0 auto 30px;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <h1>AE Products LLC</h1>
+    <a class="button" href="https://www.facebook.com/profile.php?id=61576947596225" target="_blank">Facebook</a>
+    <a class="button" href="https://aeproductsllc.com/" target="_blank">Official Website</a>
+    <a class="button" href="https://www.instagram.com/alternativeenergyproducts/" target="_blank">Instagram</a>
+
+
+</body></html>
